@@ -1,0 +1,24 @@
+[
+  {
+    "customer": "Lokesh Bharathi",
+    "items": [
+      {
+        "name": "Charcoal Powder",
+        "price": 99,
+        "quantity": 1
+      },
+      {
+        "name": "Coconut Bank",
+        "price": 200,
+        "quantity": 2
+      },
+      {
+        "name": "Coconut Cooking Ladle",
+        "price": 200,
+        "quantity": 2
+      }
+    ],
+    "totalAmount": 899,
+    "date": "11/18/2025, 10:25:16 PM"
+  }
+]
